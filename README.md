@@ -1,4 +1,4 @@
-# TensorRegressionOptimism (Biometrika)
+# TensorRegressionOptimism
 **Content**
 This is the code repository for the paper "Asymptotic optimism for tensor regression models" by Haoming Shi, Eric C. Chi, and Hengrui Luo.
 
